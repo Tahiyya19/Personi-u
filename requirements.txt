@@ -1,0 +1,11 @@
+numpy
+opencv-python
+Pillow
+cryptography
+jinja2
+scikit-learn
+pytest
+matplotlib
+# Face backend: install ONE of these (see README):
+#   insightface onnxruntime        (ArcFace, preferred)
+#   torch torchvision facenet-pytorch  (FaceNet, fallback if insightface will not install on Windows)

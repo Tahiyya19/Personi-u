@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+keys/
+device_store/
+server_store/
+data/people/
+.pytest_cache/
+
+*.pkl
+.env
+*.key
+report.html
+tampered*.zip

@@ -1,0 +1,76 @@
+victim,type,label,cosine,threshold,name,handle,ours,ours_no_registry,name_only,name_only_edit
+Ali_Naimi,A impersonation,1,0.143,0.369,ail naimi,ali_naimi,0.4282,0.4282,0.875,0.778
+Ali_Naimi,B name only,0,0.237,0.369,ali naimi Official,ali.naimi1,0.6668,0.6668,1.0,0.5
+Ali_Naimi,C face only,1,0.149,0.364,Ari Fleischer,ari_fleischer_fan,0.1985,0.1985,0.308,0.308
+Ali_Naimi,D authorized reuse,0,0.118,0.364,Ali Naimi x BrandX,brandx_official,0.0,0.2028,0.696,0.5
+Ali_Naimi,E unrelated,0,0.355,0.369,Ari Fleischer,ari_fleischer,0.6812,0.6812,0.308,0.308
+Andre_Agassi,A impersonation,1,0.822,0.369,andre agassi,andre_agаssi,1.0,1.0,1.0,1.0
+Andre_Agassi,B name only,0,-0.137,0.369,andre agassi Official,4ndre_4gassi,0.4,0.4,1.0,0.571
+Andre_Agassi,C face only,1,0.697,0.333,Ali Naimi,ali_naimi_fan,0.7553,0.7553,0.421,0.333
+Andre_Agassi,D authorized reuse,0,0.765,0.364,Andre Agassi x BrandX,brandx_official,0.0,0.8063,0.759,0.571
+Andre_Agassi,E unrelated,0,-0.163,0.364,Ali Naimi,ali_naimi,0.1553,0.1553,0.421,0.333
+Abdullah_Gul,A impersonation,1,0.739,0.333,аbdullah gul,abdull4h_gul,1.0,1.0,1.0,0.917
+Abdullah_Gul,B name only,0,-0.121,0.369,аbdullаh gul,abdullah.gul1,0.3875,0.3875,1.0,0.833
+Abdullah_Gul,C face only,1,0.825,0.369,Ana Palacio,ana_palacio_fan,0.7123,0.7123,0.286,0.167
+Abdullah_Gul,D authorized reuse,0,0.739,0.364,Abdullah Gul x BrandX,brandx_official,0.0,0.8169,0.759,0.571
+Abdullah_Gul,E unrelated,0,0.176,0.369,Ana Palacio,ana_palacio,0.2509,0.2509,0.286,0.167
+Ari_Fleischer,A impersonation,1,0.865,0.373,ari fleischеr,4ri_fleisch3r,1.0,1.0,1.0,0.923
+Ari_Fleischer,B name only,0,-0.123,0.373,air fleischer,ari.fleischer1,0.3676,0.3676,0.917,0.846
+Ari_Fleischer,C face only,1,0.846,0.369,Amelie Mauresmo,amelie_mauresmo_fan,0.7091,0.7091,0.308,0.133
+Ari_Fleischer,D authorized reuse,0,0.897,0.373,Ari Fleischer x BrandX,brandx_official,0.0,0.806,0.774,0.591
+Ari_Fleischer,E unrelated,0,0.073,0.373,Amelie Mauresmo,amelie_mauresmo,0.1091,0.1091,0.308,0.133
+Amelie_Mauresmo,A impersonation,1,0.675,0.333,4meli3 mauresmo,аmelie_maurеsmo,1.0,1.0,1.0,0.867
+Amelie_Mauresmo,B name only,0,-0.019,0.364,amelie mauresmo Official,ameli3_mauresm0,0.4,0.4,1.0,0.625
+Amelie_Mauresmo,C face only,1,0.751,0.369,Ali Naimi,ali_naimi_fan,0.7536,0.7536,0.4,0.4
+Amelie_Mauresmo,D authorized reuse,0,0.728,0.373,Amelie Mauresmo x BrandX,brandx_official,0.0,0.8107,0.8,0.625
+Amelie_Mauresmo,E unrelated,0,0.018,0.373,Ali Naimi,ali_naimi,0.1536,0.1536,0.4,0.4
+Antonio_Palocci,A impersonation,1,0.818,0.369,antonio palocci,4ntonio_palocci,1.0,1.0,1.0,1.0
+Antonio_Palocci,B name only,0,0.212,0.369,antonio palocci,antonio.palocci1,0.6136,0.6136,1.0,1.0
+Antonio_Palocci,C face only,1,0.78,0.373,Abdullah Gul,abdullah_gul_fan,0.6814,0.6814,0.24,0.133
+Antonio_Palocci,D authorized reuse,0,0.791,0.364,Antonio Palocci x BrandX,brandx_official,0.0,0.8107,0.8,0.625
+Antonio_Palocci,E unrelated,0,0.037,0.364,Abdullah Gul,abdullah_gul,0.0814,0.0814,0.24,0.133
+Ahmed_Chalabi,A impersonation,1,0.731,0.333,ahmde chalabi,аhmеd_chаlabi,0.9792,0.9792,0.917,0.846
+Ahmed_Chalabi,B name only,0,0.067,0.373,ahmed ch4l4bi,ahmed_chalabi_official,0.4,0.4,1.0,0.846
+Ahmed_Chalabi,C face only,1,0.747,0.364,Antonio Palocci,antonio_palocci_fan,0.7198,0.7198,0.308,0.267
+Ahmed_Chalabi,D authorized reuse,0,0.779,0.333,Ahmed Chalabi x BrandX,brandx_official,0.0,0.806,0.774,0.591
+Ahmed_Chalabi,E unrelated,0,-0.064,0.373,Antonio Palocci,antonio_palocci,0.1198,0.1198,0.308,0.267
+Al_Gore,A impersonation,1,0.69,0.364,аl gоrе,al.gore1,0.9786,0.9786,1.0,0.571
+Al_Gore,B name only,0,0.063,0.373,al goer,аl_gore,0.3583,0.3583,0.833,0.714
+Al_Gore,C face only,1,0.88,0.364,Arminio Fraga,arminio_fraga_fan,0.6952,0.6952,0.231,0.231
+Al_Gore,D authorized reuse,0,0.666,0.333,Al Gore x BrandX,brandx_official,0.0,0.7579,0.632,0.438
+Al_Gore,E unrelated,0,-0.121,0.373,Arminio Fraga,arminio_fraga,0.0952,0.0952,0.231,0.231
+Alan_Greenspan,A impersonation,1,0.823,0.369,4lan greensp4n,alan.greenspan1,0.9893,0.9893,1.0,0.857
+Alan_Greenspan,B name only,0,0.084,0.373,aaln greenspan,аlаn_greеnspan,0.3808,0.3808,0.923,0.857
+Alan_Greenspan,C face only,1,0.782,0.333,Antonio Palocci,antonio_palocci_fan,0.6585,0.6585,0.148,0.133
+Alan_Greenspan,D authorized reuse,0,0.695,0.333,Alan Greenspan x BrandX,brandx_official,0.0,0.82,0.788,0.609
+Alan_Greenspan,E unrelated,0,0.406,0.373,Antonio Palocci,antonio_palocci,0.6585,0.6585,0.148,0.133
+Ann_Veneman,A impersonation,1,0.798,0.333,ann veneman Official,ann_veneman_official,1.0,1.0,1.0,0.55
+Ann_Veneman,B name only,0,0.171,0.369,ann v3n3m4n,4nn_venem4n,0.5264,0.5264,1.0,0.727
+Ann_Veneman,C face only,1,0.829,0.369,Ali Naimi,ali_naimi_fan,0.7133,0.7133,0.333,0.273
+Ann_Veneman,D authorized reuse,0,0.788,0.364,Ann Veneman x BrandX,brandx_official,0.0,0.8002,0.741,0.55
+Ann_Veneman,E unrelated,0,-0.2,0.369,Ali Naimi,ali_naimi,0.1133,0.1133,0.333,0.273
+Arminio_Fraga,A impersonation,1,0.822,0.369,аrminio frаgа,arminio.fraga1,0.9885,0.9885,1.0,0.769
+Arminio_Fraga,B name only,0,0.048,0.333,arminiof raga,arminio_fraga_official,0.4,0.4,1.0,0.846
+Arminio_Fraga,C face only,1,0.864,0.369,Ann Veneman,ann_veneman_fan,0.6932,0.6932,0.273,0.154
+Arminio_Fraga,D authorized reuse,0,0.851,0.364,Arminio Fraga x BrandX,brandx_official,0.0,0.8185,0.774,0.591
+Arminio_Fraga,E unrelated,0,-0.073,0.333,Ann Veneman,ann_veneman,0.0932,0.0932,0.273,0.154
+Ana_Palacio,A impersonation,1,0.658,0.333,аna pаlаcio,anа_palаcio,1.0,1.0,1.0,0.727
+Ana_Palacio,B name only,0,0.215,0.373,аnа palаciо,аna_pаlаciо,0.6212,0.6212,1.0,0.636
+Ana_Palacio,C face only,1,0.618,0.373,Adrien Brody,adrien_brody_fan,0.6864,0.6864,0.286,0.083
+Ana_Palacio,D authorized reuse,0,0.658,0.333,Ana Palacio x BrandX,brandx_official,0.0,0.8002,0.741,0.55
+Ana_Palacio,E unrelated,0,-0.021,0.333,Adrien Brody,adrien_brody,0.0864,0.0864,0.286,0.083
+Adrien_Brody,A impersonation,1,0.63,0.369,adrien brody,adri3n_br0dy,1.0,1.0,1.0,1.0
+Adrien_Brody,B name only,0,0.131,0.333,adrine brody,4drien_br0dy,0.4933,0.4933,0.909,0.833
+Adrien_Brody,C face only,1,0.829,0.373,Alan Greenspan,alan_greenspan_fan,0.7179,0.7179,0.333,0.143
+Adrien_Brody,D authorized reuse,0,0.814,0.373,Adrien Brody x BrandX,brandx_official,0.0,0.823,0.759,0.571
+Adrien_Brody,E unrelated,0,0.136,0.369,Alan Greenspan,alan_greenspan,0.161,0.161,0.333,0.143
+Antonio_Banderas,A impersonation,1,0.499,0.333,аntoniо bаnderas,antonio.banderas1,0.9906,0.9906,1.0,0.812
+Antonio_Banderas,B name only,0,0.083,0.333,antoni obanderas,antonio.banderas1,0.3914,0.3914,1.0,0.875
+Antonio_Banderas,C face only,1,0.028,0.369,Arminio Fraga,arminio_fraga_fan,0.1611,0.1611,0.444,0.375
+Antonio_Banderas,D authorized reuse,0,-0.133,0.373,Antonio Banderas x BrandX,brandx_official,0.0,0.2327,0.811,0.64
+Antonio_Banderas,E unrelated,0,0.134,0.333,Arminio Fraga,arminio_fraga,0.2848,0.2848,0.444,0.375
+Ariel_Sharon,A impersonation,1,0.818,0.333,arie lsharon,аriеl_sharon,1.0,1.0,1.0,0.833
+Ariel_Sharon,B name only,0,-0.096,0.369,ariel sharon Official,ariel_sharon,0.4,0.4,1.0,0.571
+Ariel_Sharon,C face only,1,0.829,0.369,Al Gore,al_gore_fan,0.7291,0.7291,0.353,0.333
+Ariel_Sharon,D authorized reuse,0,0.748,0.333,Ariel Sharon x BrandX,brandx_official,0.0,0.8169,0.759,0.571
+Ariel_Sharon,E unrelated,0,0.118,0.373,Al Gore,al_gore,0.1291,0.1291,0.353,0.333
